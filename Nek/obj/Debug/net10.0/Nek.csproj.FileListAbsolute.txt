@@ -1,0 +1,14 @@
+C:\Users\2026\Desktop\C#\Less-2\Nek\bin\Debug\net10.0\Nek.exe
+C:\Users\2026\Desktop\C#\Less-2\Nek\bin\Debug\net10.0\Nek.deps.json
+C:\Users\2026\Desktop\C#\Less-2\Nek\bin\Debug\net10.0\Nek.runtimeconfig.json
+C:\Users\2026\Desktop\C#\Less-2\Nek\bin\Debug\net10.0\Nek.dll
+C:\Users\2026\Desktop\C#\Less-2\Nek\bin\Debug\net10.0\Nek.pdb
+C:\Users\2026\Desktop\C#\Less-2\Nek\obj\Debug\net10.0\Nek.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2026\Desktop\C#\Less-2\Nek\obj\Debug\net10.0\Nek.AssemblyInfoInputs.cache
+C:\Users\2026\Desktop\C#\Less-2\Nek\obj\Debug\net10.0\Nek.AssemblyInfo.cs
+C:\Users\2026\Desktop\C#\Less-2\Nek\obj\Debug\net10.0\Nek.csproj.CoreCompileInputs.cache
+C:\Users\2026\Desktop\C#\Less-2\Nek\obj\Debug\net10.0\Nek.dll
+C:\Users\2026\Desktop\C#\Less-2\Nek\obj\Debug\net10.0\refint\Nek.dll
+C:\Users\2026\Desktop\C#\Less-2\Nek\obj\Debug\net10.0\Nek.pdb
+C:\Users\2026\Desktop\C#\Less-2\Nek\obj\Debug\net10.0\Nek.genruntimeconfig.cache
+C:\Users\2026\Desktop\C#\Less-2\Nek\obj\Debug\net10.0\ref\Nek.dll
